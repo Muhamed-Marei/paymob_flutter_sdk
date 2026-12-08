@@ -9,9 +9,10 @@ A Flutter plugin for integrating Paymob payment gateway with native Android and 
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'Paymob' => 'support@paymob.com' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
+  s.source_files = 'flutter_paymob_sdk/Sources/flutter_paymob_sdk/**/*.swift'
+  s.resource_bundles = { 'flutter_paymob_sdk_privacy' => ['flutter_paymob_sdk/Sources/flutter_paymob_sdk/PrivacyInfo.xcprivacy'] }
 
-  s.vendored_frameworks = 'Frameworks/PaymobSDK.xcframework'
+  s.vendored_frameworks = 'flutter_paymob_sdk/Frameworks/PaymobSDK.xcframework'
 
   s.dependency 'Flutter'
 
